@@ -11,6 +11,7 @@ I spend most of my time inside Emacs, managing my army of AI agents. You probabl
 
 <!-- CONTRIBUTIONS:START -->
 <p>
+  <a href="https://github.com/Homebrew/brew"><img width="400" src="cards/pin/Homebrew/brew.svg" /></a>
   <a href="https://github.com/org-roam/org-roam"><img width="400" src="cards/pin/org-roam/org-roam.svg" /></a>
   <a href="https://github.com/karthink/gptel"><img width="400" src="cards/pin/karthink/gptel.svg" /></a>
   <a href="https://github.com/joaotavora/yasnippet"><img width="400" src="cards/pin/joaotavora/yasnippet.svg" /></a>
@@ -20,7 +21,6 @@ I spend most of my time inside Emacs, managing my army of AI agents. You probabl
   <a href="https://github.com/zevlg/telega.el"><img width="400" src="cards/pin/zevlg/telega.el.svg" /></a>
   <a href="https://github.com/AndreaCrotti/yasnippet-snippets"><img width="400" src="cards/pin/AndreaCrotti/yasnippet-snippets.svg" /></a>
   <a href="https://github.com/emacs-slack/emacs-slack"><img width="400" src="cards/pin/emacs-slack/emacs-slack.svg" /></a>
-  <a href="https://github.com/progfolio/elpaca"><img width="400" src="cards/pin/progfolio/elpaca.svg" /></a>
 </p>
 <!-- CONTRIBUTIONS:END -->
 
