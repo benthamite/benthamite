@@ -29,6 +29,7 @@ I spend most of my time inside Emacs, managing my army of AI agents. You probabl
 <p>
   <a href="https://github.com/benthamite/agent"><img width="400" src="cards/pin/benthamite/agent.svg" /></a>
   <a href="https://github.com/benthamite/agent-log"><img width="400" src="cards/pin/benthamite/agent-log.svg" /></a>
+  <a href="https://github.com/benthamite/agent-transcript"><img width="400" src="cards/pin/benthamite/agent-transcript.svg" /></a>
   <a href="https://github.com/benthamite/anki-noter"><img width="400" src="cards/pin/benthamite/anki-noter.svg" /></a>
   <a href="https://github.com/benthamite/annas-archive"><img width="400" src="cards/pin/benthamite/annas-archive.svg" /></a>
   <a href="https://github.com/benthamite/bib"><img width="400" src="cards/pin/benthamite/bib.svg" /></a>
