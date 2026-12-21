@@ -7,9 +7,9 @@
     .icon { fill: #0579C3 }
   </style>
   <text class="header" x="25" y="35">benthamite's GitHub stats</text>
-  <text class="stat" x="25" y="75">Total stars earned:</text><text class="stat" x="250" y="75">139</text>
-  <text class="stat" x="25" y="100">Commits (last year):</text><text class="stat" x="250" y="100">11,286</text>
-  <text class="stat" x="25" y="125">Total pull requests:</text><text class="stat" x="250" y="125">118</text>
+  <text class="stat" x="25" y="75">Total stars earned:</text><text class="stat" x="250" y="75">141</text>
+  <text class="stat" x="25" y="100">Commits (last year):</text><text class="stat" x="250" y="100">11,285</text>
+  <text class="stat" x="25" y="125">Total pull requests:</text><text class="stat" x="250" y="125">119</text>
   <text class="stat" x="25" y="150">Total issues:</text><text class="stat" x="250" y="150">278</text>
   <text class="stat" x="25" y="175">Contributed to (last year):</text><text class="stat" x="250" y="175">40</text>
 </svg>
